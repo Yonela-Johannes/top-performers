@@ -18,8 +18,8 @@
 |---|---|
 | 🌐 **Countries Indexed** | `153` |
 | 👥 **Developers Tracked** | `39,168` |
-| ⚡ **Public Commits Indexed** | `28,681,868` |
-| 🕒 **Last Dataset Update** | `Jan 1, 2027, 9:18 AM UTC` |
+| ⚡ **Public Commits Indexed** | `28,899,003` |
+| 🕒 **Last Dataset Update** | `Jan 2, 2027, 8:47 AM UTC` |
 
 *Updated automatically by GitHub Actions on every dataset refresh.*
 <!-- DATA-STATS:END -->
